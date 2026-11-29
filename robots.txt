@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://你的用户名.gitee.io/仓库名/sitemap.xml
+Sitemap: https://h274806461.github.io/geo-facts//sitemap.xml
